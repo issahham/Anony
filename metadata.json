@@ -1,0 +1,6 @@
+{
+  "name": "Vendor Market",
+  "description": "A multi-vendor e-commerce platform with secure simulated payments, inventory tracking, and dual dashboards for customers and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
